@@ -1,11 +1,5 @@
 [
   {
-    "match": "Tottenham Hotspur FC vs Fulham FC",
-    "date": "2026-12-03",
-    "tip": "Home Win",
-    "confidence": "59.5%"
-  },
-  {
     "match": "Chelsea FC vs Liverpool FC",
     "date": "2026-12-05",
     "tip": "No Clear Favorite",
@@ -56,7 +50,13 @@
   {
     "match": "Everton FC vs Fulham FC",
     "date": "2026-12-06",
+    "tip": "Home Win",
+    "confidence": "58.8%"
+  },
+  {
+    "match": "Tottenham Hotspur FC vs Arsenal FC",
+    "date": "2026-12-06",
     "tip": "No Clear Favorite",
-    "confidence": "51.0%"
+    "confidence": "48.6%"
   }
 ]

@@ -1,17 +1,5 @@
 [
   {
-    "match": "Newcastle United FC vs Sunderland AFC",
-    "date": "2026-12-06",
-    "tip": "Home Win",
-    "confidence": "60.7%"
-  },
-  {
-    "match": "Tottenham Hotspur FC vs Arsenal FC",
-    "date": "2026-12-06",
-    "tip": "No Clear Favorite",
-    "confidence": "48.6%"
-  },
-  {
     "match": "Ipswich Town FC vs Newcastle United FC",
     "date": "2026-12-12",
     "tip": "Away Win",
@@ -39,7 +27,7 @@
     "match": "Sunderland AFC vs Nottingham Forest FC",
     "date": "2026-12-13",
     "tip": "No Clear Favorite",
-    "confidence": "48.6%"
+    "confidence": "45.0%"
   },
   {
     "match": "Brighton & Hove Albion FC vs Everton FC",
@@ -51,12 +39,24 @@
     "match": "Arsenal FC vs AFC Bournemouth",
     "date": "2026-12-13",
     "tip": "No Clear Favorite",
-    "confidence": "44.5%"
+    "confidence": "44.7%"
   },
   {
     "match": "Coventry City FC vs Aston Villa FC",
     "date": "2026-12-13",
     "tip": "No Clear Favorite",
     "confidence": "45.3%"
+  },
+  {
+    "match": "Crystal Palace FC vs Manchester United FC",
+    "date": "2026-12-13",
+    "tip": "No Clear Favorite",
+    "confidence": "48.6%"
+  },
+  {
+    "match": "Hull City AFC vs Tottenham Hotspur FC",
+    "date": "2026-12-14",
+    "tip": "No Clear Favorite",
+    "confidence": "51.0%"
   }
 ]

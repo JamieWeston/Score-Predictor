@@ -1,38 +1,5 @@
 [
   {
-    "match": "Hull City AFC vs Tottenham Hotspur FC",
-    "date": "2026-12-14",
-    "predictions": {
-      "result": {
-        "home_win": 51.0,
-        "draw": 15.0,
-        "away_win": 34.0
-      },
-      "btts": {
-        "yes": 73.8,
-        "no": 26.2
-      },
-      "over_under_2_5": {
-        "over": 85,
-        "under": 15
-      },
-      "top_scorelines": [
-        {
-          "score": "3-2",
-          "probability": 5.6
-        },
-        {
-          "score": "4-2",
-          "probability": 4.9
-        },
-        {
-          "score": "2-2",
-          "probability": 4.8
-        }
-      ]
-    }
-  },
-  {
     "match": "Brentford FC vs Newcastle United FC",
     "date": "2026-12-19",
     "predictions": {
@@ -103,13 +70,13 @@
     "date": "2026-12-19",
     "predictions": {
       "result": {
-        "home_win": 40.3,
-        "draw": 15.0,
-        "away_win": 44.7
+        "home_win": 34.8,
+        "draw": 15,
+        "away_win": 50.2
       },
       "btts": {
-        "yes": 72.3,
-        "no": 27.7
+        "yes": 79.5,
+        "no": 20.5
       },
       "over_under_2_5": {
         "over": 85,
@@ -118,15 +85,15 @@
       "top_scorelines": [
         {
           "score": "3-2",
-          "probability": 5.7
+          "probability": 5.1
         },
         {
-          "score": "3-1",
-          "probability": 5.0
+          "score": "3-3",
+          "probability": 4.8
         },
         {
           "score": "4-2",
-          "probability": 5.0
+          "probability": 4.4
         }
       ]
     }
@@ -325,6 +292,39 @@
         {
           "score": "1-2",
           "probability": 7.4
+        }
+      ]
+    }
+  },
+  {
+    "match": "Chelsea FC vs Aston Villa FC",
+    "date": "2026-12-21",
+    "predictions": {
+      "result": {
+        "home_win": 42.5,
+        "draw": 15.0,
+        "away_win": 42.5
+      },
+      "btts": {
+        "yes": 73.3,
+        "no": 26.7
+      },
+      "over_under_2_5": {
+        "over": 85,
+        "under": 15
+      },
+      "top_scorelines": [
+        {
+          "score": "3-2",
+          "probability": 5.7
+        },
+        {
+          "score": "4-2",
+          "probability": 5.0
+        },
+        {
+          "score": "2-2",
+          "probability": 4.9
         }
       ]
     }

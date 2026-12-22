@@ -1,45 +1,12 @@
 [
   {
-    "match": "Chelsea FC vs Aston Villa FC",
-    "date": "2026-12-21",
-    "predictions": {
-      "result": {
-        "home_win": 42.5,
-        "draw": 15.0,
-        "away_win": 42.5
-      },
-      "btts": {
-        "yes": 73.3,
-        "no": 26.7
-      },
-      "over_under_2_5": {
-        "over": 85,
-        "under": 15
-      },
-      "top_scorelines": [
-        {
-          "score": "3-2",
-          "probability": 5.7
-        },
-        {
-          "score": "4-2",
-          "probability": 5.0
-        },
-        {
-          "score": "2-2",
-          "probability": 4.9
-        }
-      ]
-    }
-  },
-  {
     "match": "Aston Villa FC vs Leeds United FC",
     "date": "2026-12-26",
     "predictions": {
       "result": {
-        "home_win": 44.5,
+        "home_win": 48.0,
         "draw": 15.0,
-        "away_win": 40.5
+        "away_win": 37.0
       },
       "btts": {
         "yes": 77.1,
@@ -273,25 +240,25 @@
         "away_win": 45.8
       },
       "btts": {
-        "yes": 31.6,
-        "no": 68.4
+        "yes": 32.0,
+        "no": 68.0
       },
       "over_under_2_5": {
-        "over": 84.3,
-        "under": 15.7
+        "over": 85,
+        "under": 15
       },
       "top_scorelines": [
         {
-          "score": "0-1",
-          "probability": 13.5
-        },
-        {
-          "score": "0-2",
-          "probability": 11.4
-        },
-        {
           "score": "1-1",
-          "probability": 11.3
+          "probability": 12.1
+        },
+        {
+          "score": "0-1",
+          "probability": 11.9
+        },
+        {
+          "score": "1-2",
+          "probability": 9.3
         }
       ]
     }
@@ -325,6 +292,39 @@
         {
           "score": "2-0",
           "probability": 6.5
+        }
+      ]
+    }
+  },
+  {
+    "match": "Crystal Palace FC vs Arsenal FC",
+    "date": "2026-12-27",
+    "predictions": {
+      "result": {
+        "home_win": 37.2,
+        "draw": 15.0,
+        "away_win": 47.8
+      },
+      "btts": {
+        "yes": 66.1,
+        "no": 33.9
+      },
+      "over_under_2_5": {
+        "over": 85,
+        "under": 15
+      },
+      "top_scorelines": [
+        {
+          "score": "3-1",
+          "probability": 6.0
+        },
+        {
+          "score": "3-2",
+          "probability": 6.0
+        },
+        {
+          "score": "2-1",
+          "probability": 5.5
         }
       ]
     }
